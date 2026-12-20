@@ -3,7 +3,7 @@
 
 package:
   name: r-rrum
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a1856ae33717dbf340b7d20e78c00ef16241f7e8236539cf98e51116a0237e60
 
 build:
-  number: 0
+  number: 1
 
   rpaths:
     - lib/R/lib/
